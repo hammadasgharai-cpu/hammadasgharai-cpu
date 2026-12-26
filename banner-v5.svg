@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f0d"/>
+      <stop offset="0.55" stop-color="#0d1512"/>
+      <stop offset="1" stop-color="#101c14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#84cc16"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#bg)"/>
+  <rect width="1200" height="460" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
+  <circle cx="1080" cy="40" r="220" fill="#84cc16" opacity="0.07"/>
+  <circle cx="60" cy="440" r="180" fill="#22c55e" opacity="0.05"/>
+
+  <!-- status pill -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="72" y="52" width="252" height="34" rx="17" fill="#84cc16" fill-opacity="0.10" stroke="#84cc16" stroke-opacity="0.45"/>
+    <circle cx="94" cy="69" r="5" fill="#a3e635"/>
+    <text x="110" y="75" font-size="14" font-weight="700" letter-spacing="2.5" fill="#bef264">OPEN FOR PROJECTS</text>
+  </g>
+
+  <text x="72" y="162" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Hammad Asghar</text>
+
+  <text x="74" y="206" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e4e4e7">Website Developer <tspan fill="#84cc16">·</tspan> Web Apps <tspan fill="#84cc16">·</tspan> E-commerce</text>
+
+  <rect x="74" y="228" width="72" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="74" y="272" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#a1a1aa">Complete websites for small businesses in Pakistan — WhatsApp ordering,</text>
+  <text x="74" y="302" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#a1a1aa">secure admin panels, backups &amp; Google-ready SEO. Checked live.</text>
+
+  <!-- stat row -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="74" y="362" font-size="30" font-weight="800" fill="#ffffff">7+</text>
+    <text x="74" y="388" font-size="13" font-weight="600" letter-spacing="1.5" fill="#71717a">LIVE PROJECTS</text>
+
+    <line x1="212" y1="338" x2="212" y2="392" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="238" y="362" font-size="30" font-weight="800" fill="#ffffff">100%</text>
+    <text x="238" y="388" font-size="13" font-weight="600" letter-spacing="1.5" fill="#71717a">MOBILE-FIRST</text>
+
+    <line x1="408" y1="338" x2="408" y2="392" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="434" y="362" font-size="30" font-weight="800" fill="#ffffff">Owner</text>
+    <text x="434" y="388" font-size="13" font-weight="600" letter-spacing="1.5" fill="#71717a">ADMIN + BACKUP CONTROL</text>
+  </g>
+
+  <!-- terminal card -->
+  <g>
+    <rect x="760" y="72" width="368" height="316" rx="16" fill="#0b100e" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="760" y="72" width="368" height="44" rx="16" fill="#ffffff" fill-opacity="0.04"/>
+    <rect x="760" y="100" width="368" height="16" fill="#ffffff" fill-opacity="0.04"/>
+    <circle cx="788" cy="94" r="6" fill="#ef4444" opacity="0.85"/>
+    <circle cx="810" cy="94" r="6" fill="#f59e0b" opacity="0.85"/>
+    <circle cx="832" cy="94" r="6" fill="#22c55e" opacity="0.85"/>
+    <text x="985" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#71717a">hammad@kabirwala: ~/projects</text>
+
+    <g font-family="ui-monospace, Consolas, monospace" font-size="15">
+      <text x="788" y="152" fill="#a3e635">$</text>
+      <text x="808" y="152" fill="#e4e4e7">whoami</text>
+      <text x="788" y="180" fill="#a1a1aa">website-developer · kabirwala, pk</text>
+
+      <text x="788" y="220" fill="#a3e635">$</text>
+      <text x="808" y="220" fill="#e4e4e7">ls live-projects/</text>
+      <text x="788" y="248" fill="#7dd3fc">sales-stock-manager</text>
+      <text x="788" y="274" fill="#7dd3fc">shakeel-traders</text>
+      <text x="788" y="300" fill="#7dd3fc">charsi420  ecommerce  clinic</text>
+
+      <text x="788" y="340" fill="#a3e635">$</text>
+      <text x="808" y="340" fill="#e4e4e7">status</text>
+      <text x="788" y="366" fill="#bef264">✓ all systems live &amp; verified</text>
+    </g>
+  </g>
+</svg>
