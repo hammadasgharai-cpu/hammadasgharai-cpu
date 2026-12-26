@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="logo.svg" alt="Hammad Asghar logo" width="110"/>
-
 <img src="banner.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=A3E635&center=true&vCenter=true&width=720&lines=Business+Websites+that+look+real+%26+premium;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+%28PWA%29+for+small+shops;Google-ready+SEO+%2B+Logo+Design" alt="What I build"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=2600&pause=900&color=A3E635&background=07130B&center=true&vCenter=true&width=900&height=44&lines=Professional+Business+Websites;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+%28PWA%29+for+Small+Shops;Google-Ready+SEO+%2B+Logo+Design" alt="What I build"/>
 
 <br/>
 
