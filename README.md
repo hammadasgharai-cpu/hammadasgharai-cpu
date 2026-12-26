@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="banner.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
+<img src="banner-v4.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=A3E635&background=0B0F0C&center=true&vCenter=true&width=900&height=42&lines=Professional+Business+Websites;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+for+Small+Shops;Google-Ready+SEO+%2B+Logo+Design" alt="What I build"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=2600&pause=900&color=A3E635&background=07130B&center=true&vCenter=true&width=900&height=44&lines=Professional+Business+Websites;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+%28PWA%29+for+Small+Shops;Google-Ready+SEO+%2B+Logo+Design" alt="What I build"/>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Live-84cc16?style=for-the-badge)](https://hammad-portfolio-sandy.vercel.app)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0326--7347982-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923267347982)
-[![Fiverr](https://img.shields.io/badge/Fiverr-Logo_Design-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](http://www.fiverr.com/s/wbD0W4B)
-[![Email](https://img.shields.io/badge/Email-hammadthis1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hammadthis1@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live-84cc16?style=flat-square&labelColor=111827)](https://hammad-portfolio-sandy.vercel.app)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0326--7347982-111827?style=flat-square&labelColor=111827&logo=whatsapp&logoColor=25D366)](https://wa.me/923267347982)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Logo_Design-111827?style=flat-square&labelColor=111827&logo=fiverr&logoColor=1DBF73)](http://www.fiverr.com/s/wbD0W4B)
+[![Email](https://img.shields.io/badge/Email-hammadthis1%40gmail.com-111827?style=flat-square&labelColor=111827&logo=gmail&logoColor=white)](mailto:hammadthis1@gmail.com)
 
 **Medical stores · Agriculture shops · E-commerce · Gaming platforms · Local businesses**
 
