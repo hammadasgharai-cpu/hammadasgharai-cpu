@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-v5.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
+<img src="banner-v6.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2600&pause=900&color=A3E635&background=0A0F0D&center=true&vCenter=true&width=900&height=40&lines=Professional+Business+Websites;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+for+Small+Shops;Google-Ready+SEO+%2B+Logo+Design" alt="What I build"/>
 
@@ -14,6 +14,8 @@
 **Medical stores · Agriculture shops · E-commerce · Gaming platforms · Local businesses**
 
 Kabirwala, Khanewal, Pakistan &nbsp;•&nbsp; Urdu / Roman Urdu / English &nbsp;•&nbsp; Open to new projects
+
+**[Featured Work](#-featured-work)** · **[Services](#-what-i-build)** · **[How I Work](#-how-i-work)** · **[FAQ](#-faq)** · **[Contact](#-contact-card)**
 
 </div>
 
@@ -136,6 +138,26 @@ Pharmacy website with live search, product filters, cart and WhatsApp checkout, 
 
 ---
 
+## 🆕 Recent Delivery — December 2026
+
+| Project | What shipped | Live |
+|---|---|---|
+| 📊 **Sales & Stock Manager** | Installable PWA, server data, daily auto-backup, 4-digit PIN encrypted backup, admin product control | [Open app](https://hammad-sales-stock.vercel.app) · [Code](https://github.com/hammadasgharai-cpu/sales-stock-app) |
+| 🏭 **Multan Industry Demos** | Demo websites for textile, flour, cotton & agro businesses — WhatsApp enquiry on each demo | [Open demos](https://multan-leads-demo.vercel.app) |
+| 🛒 **E-commerce Store** | Server-synced products/prices, admin dashboard, cart, wishlist, coupons, order tracking | [Open store](https://hammad-ecommerce-demo.vercel.app) |
+| 🏥 **Clinic Automation** | Appointment booking, token, reminders, waitlist, owner daily report | [Open demo](https://clinic-automation-demo.vercel.app) |
+
+## 💻 Code You Can Inspect
+
+| Repository | What it shows |
+|---|---|
+| **[sales-stock-app](https://github.com/hammadasgharai-cpu/sales-stock-app)** | PWA + server API + PIN-encrypted backup, built for a real shop workflow |
+| **[hammad-portfolio](https://github.com/hammadasgharai-cpu/hammad-portfolio)** | Portfolio site with SEO landing pages, sitemap & WhatsApp contact |
+
+> Baqi client projects live links par dekhe ja sakte hain — client ka code aur admin unhi ke control mein rehta hai.
+
+---
+
 ## 🔍 Project Deep-Dives
 
 <details>
@@ -251,6 +273,18 @@ flowchart LR
 3. **Mobile-first** — most customers open on a phone, so the phone view comes first
 4. **Your control** — admin panel and backup, so your data stays in your hands
 5. **Live & verified** — every project is checked live before it is called done
+
+## 📅 Pehle 7 Din — Kaam Kaise Hota Hai
+
+| Din | Kya hota hai |
+|---|---|
+| **Day 1** | WhatsApp par baat — business naam, products/services, number |
+| **Day 1–2** | Aap ke naam ka **demo** tayyar, link par khud check karein |
+| **Day 2–3** | Pasand / changes — naam, photos, products theek kiye jate hain |
+| **Day 3–5** | Admin panel, WhatsApp ordering, backup setup |
+| **Day 5–7** | Live deploy, Google SEO/Search Console, final live check & handover |
+
+*Timeline project ke size par depend karti hai — demo pehle, faisla baad mein.*
 
 ## ✅ Every Delivery Includes
 
