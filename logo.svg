@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9f99d"/><stop offset=".5" stop-color="#84cc16"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef3c7"/><stop offset=".5" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <radialGradient id="bg" cx=".5" cy=".38" r=".85"><stop offset="0" stop-color="#12240f"/><stop offset="1" stop-color="#030604"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="14" y="14" width="484" height="484" rx="100" fill="none" stroke="url(#lime)" stroke-width="7"/>
+  <rect x="34" y="34" width="444" height="444" rx="84" fill="none" stroke="#f59e0b" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M116 208 L156 96 L222 168 L256 76 L290 168 L356 96 L396 208 Z" fill="url(#gold)"/>
+  <circle cx="156" cy="82" r="17" fill="#fde68a"/><circle cx="256" cy="60" r="19" fill="#fde68a"/><circle cx="356" cy="82" r="17" fill="#fde68a"/>
+  <rect x="116" y="222" width="280" height="22" rx="11" fill="url(#gold)"/>
+  <text x="256" y="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="168" font-weight="900" letter-spacing="2" fill="#ffffff">H<tspan fill="#a3e635">A</tspan></text>
+  <rect x="156" y="428" width="200" height="14" rx="7" fill="url(#lime)"/>
+</svg>

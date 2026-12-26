@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="logo.svg" alt="Hammad Asghar logo" width="110"/>
+
 <img src="banner.svg" alt="Hammad Asghar — Website Developer, Kabirwala, Pakistan" width="100%"/>
 
 <br/>
@@ -18,6 +20,21 @@
 📍 Kabirwala, Khanewal, Pakistan &nbsp;•&nbsp; 🗣️ Urdu / Roman Urdu / English &nbsp;•&nbsp; 🟢 Open to new projects
 
 </div>
+
+
+## ⚡ At a Glance
+
+| 👤 Developer | 📍 Location | 🗣️ Languages | 🟢 Availability |
+|---|---|---|---|
+| **Hammad Asghar** | Kabirwala, Khanewal, Pakistan | Urdu · Roman Urdu · English | Open to new projects |
+
+| 🚀 Live Projects | 📱 Design | 🔐 Security | 🔍 Google |
+|---|---|---|---|
+| **7+ in production** | Mobile-first, premium look | Admin PIN/password + encrypted backup | SEO + Search Console setup |
+
+**Industries I build for:** 💊 Medical stores · 🌾 Agriculture & dairy · 🛒 E-commerce · 📱 Mobile shops · 🏥 Clinics · 🎮 Gaming platforms · 🏪 Local retail
+
+> **My promise:** demo pehle aap ke naam se, pasand aaye to live — website real lagegi, control aap ke paas rahega, aur har cheez live check kar ke di jayegi.
 
 ---
 
@@ -294,6 +311,17 @@ Google kab index kare, is ki guarantee koi nahi de sakta — lekin sahi
 setup se website Google par aane ke liye tayyar hoti hai.
 
 </details>
+
+
+## 📇 Contact Card
+
+| | |
+|---|---|
+| 💬 **WhatsApp** | [0326-7347982](https://wa.me/923267347982) — sab se fast reply yahin milta hai |
+| 🌐 **Portfolio** | [hammad-portfolio-sandy.vercel.app](https://hammad-portfolio-sandy.vercel.app) |
+| ✉️ **Email** | [hammadthis1@gmail.com](mailto:hammadthis1@gmail.com) |
+| 🎨 **Fiverr** | [@hammadcreateslo](http://www.fiverr.com/s/wbD0W4B) — logo design gig live |
+| 📍 **Area** | Kabirwala · Khanewal · Multan, Pakistan (online kaam har jagah) |
 
 ---
 
