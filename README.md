@@ -4,12 +4,18 @@
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=A3E635&center=true&vCenter=true&width=720&lines=Business+Websites+that+look+real+%26+premium;WhatsApp+Ordering+%2B+Secure+Admin+Panels;Installable+Web+Apps+%28PWA%29+for+small+shops;Google-ready+SEO+%2B+Logo+Design" alt="What I build"/>
+
+<br/>
+
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Live-84cc16?style=for-the-badge)](https://hammad-portfolio-sandy.vercel.app)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0326--7347982-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923267347982)
 [![Fiverr](https://img.shields.io/badge/Fiverr-Logo_Design-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](http://www.fiverr.com/s/wbD0W4B)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hammadthis1@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hammadthis1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hammadthis1@gmail.com)
 
 **Medical stores · Agriculture shops · E-commerce · Gaming platforms · Local businesses**
+
+📍 Kabirwala, Khanewal, Pakistan &nbsp;•&nbsp; 🗣️ Urdu / Roman Urdu / English &nbsp;•&nbsp; 🟢 Open to new projects
 
 </div>
 
@@ -22,6 +28,11 @@ I build complete, ready-to-use digital systems for small businesses — not just
 pretty page, but a website with **WhatsApp ordering, a secure admin panel,
 server-side data, backups and Google-ready SEO**, checked live before delivery.
 
+My customers are shop owners, not tech people. So every project is built
+**mobile-first, in simple language, and easy to run from a phone** — the owner
+changes products and prices himself, orders land on his own WhatsApp, and his
+data stays under his control.
+
 | | |
 |---|---|
 | 🚀 **Live projects** | 7+ websites & web apps running in production |
@@ -29,6 +40,7 @@ server-side data, backups and Google-ready SEO**, checked live before delivery.
 | 🛡️ **Owner control** | Admin panel + backup — your data stays in your hands |
 | 🔍 **Google-ready** | Search Console, sitemap, meta tags, local search setup |
 | 💬 **WhatsApp-first** | Orders and enquiries land directly on your WhatsApp |
+| ✅ **Verified live** | Every project is opened and checked live before delivery |
 
 ---
 
@@ -43,7 +55,7 @@ Sales, stock, udhaar, billing & PDF reports for small shops — installable PWA 
 
 **[▶ Open Live App](https://hammad-sales-stock.vercel.app)** · **[💻 View Code](https://github.com/hammadasgharai-cpu/sales-stock-app)**
 
-`PWA` `JavaScript` `Vercel Blob` `Admin PIN`
+`PWA` `JavaScript` `Vercel Blob` `Admin PIN` `Encrypted Backup`
 
 </td>
 <td width="50%" valign="top">
@@ -53,7 +65,7 @@ Agriculture shop website with full admin panel, server-side saving for every vis
 
 **[▶ Open Live Site](https://shakeeltraders.vercel.app)**
 
-`Admin Panel` `Server Sync` `WhatsApp Orders` `SEO`
+`Admin Panel` `Server Sync` `WhatsApp Orders` `SEO` `Indexed on Google`
 
 </td>
 </tr>
@@ -97,7 +109,7 @@ Pharmacy website with live search, product filters, cart and WhatsApp checkout, 
 
 **[▶ Open Live Site](https://bilal-medical-hall-hammddev.vercel.app)**
 
-`Pharmacy` `Search` `WhatsApp Checkout`
+`Pharmacy` `Search` `WhatsApp Checkout` `Urdu/English`
 
 </td>
 </tr>
@@ -108,6 +120,78 @@ Pharmacy website with live search, product filters, cart and WhatsApp checkout, 
 **[🌐 See all projects on my portfolio →](https://hammad-portfolio-sandy.vercel.app)**
 
 </div>
+
+---
+
+## 🔍 Project Deep-Dives
+
+<details>
+<summary><b>📊 Sales & Stock Manager — paper register ki jagah mobile app</b></summary>
+
+<br/>
+
+A salesman/small-shop app built from the client's own screenshots: dashboard
+(Total Sale, Received, Udhaar Aaya/Diya, Total Cash, Shops Visited), customers
+with routes and opening balances, products with Box Price / Cotton Rate / live
+stock, multi-item billing where stock and udhaar update automatically, daily
+sales report with PDF, and a 5-second splash screen.
+
+- **Installable PWA** — Chrome se install, home-screen icon, full-screen, offline shell
+- **Server data** — every phone sees the same numbers, automatic daily server backup
+- **PIN backup** — 4-digit PIN, AES-GCM encrypted file, save to mobile / Google Drive
+- **Admin security** — product/price/stock changes only after Admin PIN; totals are
+  calculated from real bills and payments, never typed by hand
+
+**Live:** https://hammad-sales-stock.vercel.app ·
+**Code:** https://github.com/hammadasgharai-cpu/sales-stock-app
+
+</details>
+
+<details>
+<summary><b>🌾 Farming With Shakeel Nawaz — agriculture shop, owner ke control mein</b></summary>
+
+<br/>
+
+Online-store style website for an agriculture business: 24 products, search,
+filters, quick-view, order drawer and WhatsApp ordering with **no prices shown**
+(the owner tells the price himself on WhatsApp). The admin panel gives the owner
+full control — products, photos and site data save **server-side**, so a change
+made on one phone shows to every visitor. Backup download/restore and automatic
+snapshots are built in, the homepage is **indexed on Google**, and a shop-counter
+QR code opens the site.
+
+**Live:** https://shakeeltraders.vercel.app
+
+</details>
+
+<details>
+<summary><b>🎮 CHARSI420 — Free Fire tournament platform</b></summary>
+
+<br/>
+
+Tournament website for Pakistani Free Fire players: match registration with
+slots, player wallet, referral system (referrer + friend bonus on first
+deposit), email OTP login, keyword SEO pages and Google Search Console setup.
+
+**Live:** https://charsifree.cv
+
+</details>
+
+<details>
+<summary><b>🛒 E-commerce Store — admin change, har phone par live</b></summary>
+
+<br/>
+
+Premium Daraz/Shopify-style store: hero, flash sale, real product photos,
+search/categories, cart, wishlist, coupon, order tracking, register/login and
+WhatsApp checkout. Products and prices live **on the server** — when the admin
+changes a price, every customer's phone shows the new price. Admin login is
+server-verified with lockout and activity log; full SEO (sitemap, robots,
+manifest) is included.
+
+**Live:** https://hammad-ecommerce-demo.vercel.app
+
+</details>
 
 ---
 
@@ -135,10 +219,19 @@ Pharmacy website with live search, product filters, cart and WhatsApp checkout, 
 ![SEO](https://img.shields.io/badge/SEO-Google_Search_Console-4285F4?style=flat-square&logo=google&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-Ordering_Systems-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![Admin](https://img.shields.io/badge/Admin-Secure_Panels-111827?style=flat-square&logo=shield&logoColor=white)
+![Backup](https://img.shields.io/badge/Backup-Encrypted_%26_Auto-0f766e?style=flat-square&logo=databricks&logoColor=white)
 
 </div>
 
 ## 🤝 How I Work
+
+```mermaid
+flowchart LR
+    A["💬 Baat-cheet<br/>WhatsApp par"] --> B["🎨 Demo First<br/>aap ke naam ki website"]
+    B --> C["👀 Aap ka Review<br/>pasand / changes"]
+    C --> D["🚀 Live Deploy<br/>checked & verified"]
+    D --> E["🔐 Handover<br/>admin + backup control"]
+```
 
 1. **Demo first** — you see your website in your own business name before deciding
 2. **Real & premium** — built to look like a real business, never a basic template
@@ -146,14 +239,72 @@ Pharmacy website with live search, product filters, cart and WhatsApp checkout, 
 4. **Your control** — admin panel and backup, so your data stays in your hands
 5. **Live & verified** — every project is checked live before it is called done
 
+## ✅ Every Delivery Includes
+
+- [x] Mobile-first, fast-loading design that looks like a real business
+- [x] WhatsApp order/contact buttons wired to **your** number
+- [x] Admin panel where needed — products, prices, photos in your control
+- [x] Backup/restore so your data is never trapped in one phone
+- [x] SEO basics — title, description, sitemap, Google Search Console setup
+- [x] Live link checked and verified before handover
+
+---
+
+## ❓ FAQ
+
+<details>
+<summary><b>Website banwane ke liye kya chahiye?</b></summary>
+
+<br/>
+
+Sirf aap ke business ka naam, products/services ki list aur WhatsApp number.
+Demo pehle aap ke naam se bana kar dikhaya jata hai — pasand aaye to aage
+baat hoti hai, na aaye to koi majboori nahi.
+
+</details>
+
+<details>
+<summary><b>Price kahan likhi hoti hai?</b></summary>
+
+<br/>
+
+Price captions ya website par zabardasti nahi likhi jati. Customer WhatsApp
+par poochta hai aur aap khud price batate hain — bilkul dukaan ki tarah.
+
+</details>
+
+<details>
+<summary><b>Admin panel ka control kis ke paas hota hai?</b></summary>
+
+<br/>
+
+Aap ke paas. Products, prices aur photos aap khud change kar sakte hain,
+changes server par save hote hain aur har visitor ko wohi dikhta hai.
+Backup file bhi aap apne mobile / Google Drive mein rakh sakte hain.
+
+</details>
+
+<details>
+<summary><b>Google par website kab aayegi?</b></summary>
+
+<br/>
+
+SEO setup, sitemap aur Search Console mein submit kar diya jata hai.
+Google kab index kare, is ki guarantee koi nahi de sakta — lekin sahi
+setup se website Google par aane ke liye tayyar hoti hai.
+
+</details>
+
 ---
 
 <div align="center">
 
 ### 📩 Start Your Project
 
-**[💬 WhatsApp: 0326-7347982](https://wa.me/923267347982)** · **[🌐 Portfolio](https://hammad-portfolio-sandy.vercel.app)** · **[✉️ hammadthis1@gmail.com](mailto:hammadthis1@gmail.com)**
+**[💬 WhatsApp: 0326-7347982](https://wa.me/923267347982)** · **[🌐 Portfolio](https://hammad-portfolio-sandy.vercel.app)** · **[✉️ hammadthis1@gmail.com](mailto:hammadthis1@gmail.com)** · **[🎨 Fiverr Logo Gig](http://www.fiverr.com/s/wbD0W4B)**
 
 *Currently building websites for local businesses in Kabirwala & Multan — open to new projects.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=84cc16&height=70&section=footer" width="100%" alt=""/>
 
 </div>
